@@ -844,22 +844,6 @@ class OptionsPanel extends PSRoomPanel {
 				</label>
 			</p>
 			<hr />
-			<div class="construction">
-				<p>
-					This is the new client.
-				</p>
-				<label class="label" style="width:auto">{TL.label(TL`Default`)}<select
-					name="defaultclient" class="select" onChange={this.setDefaultClient} value={defaultClient}
-				>
-					<option value="old">Old client</option>
-					<option value="new">New client</option>
-				</select></label>
-				<p>
-					<a class="button" href="/oldclient" style="font-weight: normal">
-						{defaultClient === 'old' ? "Back to old client" : "Use old client temporarily"}
-					</a>
-				</p>
-			</div>
 			<hr />
 			<h3>{TL`Appearance`}</h3>
 			<p>
